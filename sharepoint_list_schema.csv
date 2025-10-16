@@ -1,0 +1,7 @@
+DisplayName,InternalName,Type,Additional
+Title,Title,Text,
+Status,Status,Choice,New;In Progress;On Hold;Closed
+Owner,Owner,Person,AllowMultiple=false
+DueDate,DueDate,DateOnly,Format=yyyy-MM-dd
+Priority,Priority,Choice,Low;Medium;High
+Link,Link,Hyperlink,

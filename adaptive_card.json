@@ -1,0 +1,61 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "body": [
+    {
+      "type": "TextBlock",
+      "weight": "Bolder",
+      "size": "Medium",
+      "text": "Daily Issues Digest"
+    },
+    {
+      "type": "TextBlock",
+      "isSubtle": true,
+      "spacing": "None",
+      "text": "${date}",
+      "wrap": true
+    },
+    {
+      "type": "TextBlock",
+      "text": "Items: ${count}",
+      "wrap": true,
+      "spacing": "Small"
+    },
+    {
+      "type": "FactSet",
+      "facts": [
+        {
+          "title": "Title",
+          "value": "${title}"
+        },
+        {
+          "title": "Owner",
+          "value": "${owner}"
+        },
+        {
+          "title": "Due",
+          "value": "${due}"
+        },
+        {
+          "title": "Priority",
+          "value": "${priority}"
+        },
+        {
+          "title": "Status",
+          "value": "${status}"
+        }
+      ]
+    },
+    {
+      "type": "ActionSet",
+      "actions": [
+        {
+          "type": "Action.OpenUrl",
+          "title": "Open Item",
+          "url": "${link}"
+        }
+      ]
+    }
+  ]
+}
